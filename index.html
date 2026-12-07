@@ -3,15 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pet Club</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <header class="site-header">
+        <button
+            id="sidebar-toggle"
+            class="menu-button"
+            type="button"
+            aria-controls="sidebar"
+            aria-expanded="true"
+        >
+            <img src="assets/icons/menu.svg" alt="">
+            <span>Menu</span>
+        </button>
+
+        <span class="site-title">Pet Club</span>
+    </header>
+
+    <aside id="sidebar" class="sidebar" aria-label="Menu lateral">
+        <div class="sidebar-heading">
+            <h2>Menu</h2>
+
+            <button
+                id="sidebar-close"
+                class="close-button"
+                type="button"
+                aria-label="Fechar menu lateral"
+            >
+                <img src="assets/icons/x.svg" alt="">
+            </button>
+        </div>
+
+        <nav class="sidebar-links" aria-label="Navegação principal">
+            <a class="nav-link" href="#inicio">
+                <img src="assets/icons/house.svg" alt="">
+                <span>Início</span>
+            </a>
+
+            <span class="nav-link unavailable" aria-disabled="true">
+                <img src="assets/icons/shopping-bag.svg" alt="">
+                <span>Produtos</span>
+                <small>Em breve</small>
+            </span>
+
+            <span class="nav-link unavailable" aria-disabled="true">
+                <img src="assets/icons/shopping-cart.svg" alt="">
+                <span>Carrinho</span>
+                <small>Em breve</small>
+            </span>
+
+            <a class="nav-link" href="support.html">
+               <img src="assets/icons/headset.svg" alt="">
+               <span>Suporte</span>
+            </a>
+        </nav>
+    </aside>
+
     <main>
-        <h1>Pet Club</h1>
+        <section id="inicio" class="page-section">
+            <h1>Bem-vindo ao Pet Club!</h1>
+
+            <p>
+                Um espaço para conhecer produtos para pets.
+                O catálogo e o carrinho estão em desenvolvimento.
+            </p>
+        </section>
     </main>
+
+    <footer>
+        &copy; 2026 Pet Club
+    </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
-ssssss

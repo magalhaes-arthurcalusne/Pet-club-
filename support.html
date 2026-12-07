@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suporte | Pet Club</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cabeçalho compartilhado com a página inicial -->
+    <header class="site-header">
+        <button
+            id="sidebar-toggle"
+            class="menu-button"
+            type="button"
+            aria-controls="sidebar"
+            aria-expanded="true"
+        >
+            <img src="assets/icons/menu.svg" alt="">
+            <span>Menu</span>
+        </button>
+
+        <span class="site-title">Pet Club</span>
+    </header>
+
+    <!-- Navegação lateral compartilhada entre as páginas -->
+    <aside id="sidebar" class="sidebar" aria-label="Menu lateral">
+        <div class="sidebar-heading">
+            <h2>Menu</h2>
+
+            <button
+                id="sidebar-close"
+                class="close-button"
+                type="button"
+                aria-label="Fechar menu lateral"
+            >
+                <img src="assets/icons/x.svg" alt="">
+            </button>
+        </div>
+
+        <nav class="sidebar-links" aria-label="Navegação principal">
+            <a class="nav-link" href="index.html">
+                <img src="assets/icons/house.svg" alt="">
+                <span>Início</span>
+            </a>
+
+            <span class="nav-link unavailable" aria-disabled="true">
+                <img src="assets/icons/shopping-bag.svg" alt="">
+                <span>Produtos</span>
+                <small>Em breve</small>
+            </span>
+
+            <span class="nav-link unavailable" aria-disabled="true">
+                <img src="assets/icons/shopping-cart.svg" alt="">
+                <span>Carrinho</span>
+                <small>Em breve</small>
+            </span>
+
+            <a class="nav-link" href="support.html" aria-current="page">
+                <img src="assets/icons/headset.svg" alt="">
+                <span>Suporte</span>
+            </a>
+        </nav>
+    </aside>
+
+    <main class="support-main">
+        <!-- Apresentação da página de suporte -->
+        <section class="support-hero">
+            <p class="support-label">CENTRAL DE AJUDA</p>
+            <h1>Como podemos ajudar?</h1>
+            <p>
+                Encontre respostas rápidas sobre o Pet Club e sobre as áreas
+                que ainda estão sendo preparadas.
+            </p>
+        </section>
+
+        <!-- Perguntas frequentes: conteúdo informativo, sem coleta de dados -->
+        <section class="faq-section" aria-labelledby="faq-title">
+            <h2 id="faq-title">Perguntas frequentes</h2>
+
+            <details class="faq-item">
+                <summary>O que é o Pet Club?</summary>
+                <p>
+                    O Pet Club é um projeto de loja virtual pensado para reunir
+                    produtos para pets.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Já posso ver os produtos?</summary>
+                <p>
+                    O catálogo ainda está em desenvolvimento e será adicionado
+                    em uma próxima etapa.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>O carrinho já funciona?</summary>
+                <p>
+                    Ainda não. O carrinho também está marcado como “Em breve”
+                    no menu.
+                </p>
+            </details>
+        </section>
+
+        <a class="support-home-link" href="index.html">Voltar para o Início</a>
+    </main>
+
+    <footer>
+        &copy; 2026 Pet Club
+    </footer>
+
+    <!-- Reutiliza o JavaScript do menu lateral -->
+    <script src="script.js"></script>
+</body>
+</html>
