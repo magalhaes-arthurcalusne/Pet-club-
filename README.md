@@ -34,15 +34,6 @@ O site não usa um framework de interface. As páginas são arquivos HTML, CSS e
 - `script.js` controla o menu e o envio do formulário.
 - `assets/` guarda o favicon e os ícones usados no site.
 
-## Como abrir o projeto
-
-1. Baixe ou clone o repositório.
-2. Abra a pasta do projeto no Visual Studio Code.
-3. Inicie a página `index.html` com uma extensão de servidor local, como o Live Server.
-4. Use uma conexão com a internet para carregar a biblioteca do Supabase e enviar mensagens pelo formulário.
-
-A configuração pública de conexão com o projeto Supabase fica no `script.js`. A chave usada no navegador é a chave publicável. Uma chave secreta de serviço não deve ser colocada no código do site.
-
 ## Próximos passos
 
 Produtos e Carrinho estão planejados para etapas futuras. A prioridade atual é concluir e apresentar a página inicial e o suporte com o formulário conectado ao banco de dados.
